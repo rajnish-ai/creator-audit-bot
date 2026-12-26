@@ -1,0 +1,8 @@
+.env
+user_keys.json
+cookies_*.txt
+downloads/
+frames/
+__pycache__/
+*.pyc
+.venv/
